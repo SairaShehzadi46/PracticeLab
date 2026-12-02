@@ -15,7 +15,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 // Home route
 app.get('/', (req, res) => {
     res.send(`
-        <h1>Welcome to My Node.js Application!</h1>
+        <h1>Welcome to My VM with docker Application!</h1>
         <p>Application is running successfully.</p>
     `);
 });
